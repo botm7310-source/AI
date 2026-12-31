@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="ASAD AI — مساعد ذكي من تطوير أبو أسد">
+  <title>ASAD AI | أبو أسد</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div><strong>ASAD <span>AI</span></strong><small>صناعة أبو أسد</small></div>
+      </div>
+      <button class="new-chat" id="newChatBtn"><span aria-hidden="true">＋</span> محادثة جديدة</button>
+      <div class="side-label">المحادثات</div>
+      <div id="historyList" class="history-list" aria-live="polite"></div>
+      <div class="side-footer"><span class="status-dot"></span> جاهز للمساعدة <small>ASAD AI</small></div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="فتح القائمة">☰</button>
+        <div class="top-title"><span class="online-dot"></span><div><strong>ASAD AI</strong><small>مساعدك الذكي الشخصي</small></div></div>
+        <button class="icon-btn" id="clearBtn" aria-label="مسح المحادثة الحالية" title="مسح المحادثة الحالية">⌫</button>
+      </header>
+
+      <section class="chat-area" id="chatArea" aria-label="منطقة المحادثة" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="hero-logo">A<span>✦</span></div>
+          <p class="eyebrow">YOUR INTELLIGENT ASSISTANT</p>
+          <h1>أهلاً بك في <em>ASAD AI</em></h1>
+          <p class="welcome-copy">أنا هنا لمساعدتك في البرمجة، البحث، التحليل، والأفكار. ابدأ محادثتك الآن.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="اشرح لي الذكاء الاصطناعي بطريقة مبسطة">✧ اشرح لي الذكاء الاصطناعي</button>
+            <button class="suggestion" data-prompt="ساعدني في كتابة كود Python احترافي">⌘ ساعدني في البرمجة</button>
+            <button class="suggestion" data-prompt="ابحث عن أهم أخبار التقنية اليوم مع المصادر">◎ ابحث عن أخبار التقنية</button>
+          </div>
+        </div>
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <div class="tool-row">
+          <label class="toggle-tool"><input type="checkbox" id="webToggle"><span class="toggle-ui"></span> بحث الإنترنت</label>
+          <span class="voice-hint" id="voiceHint">الصوت متاح حسب دعم المتصفح</span>
+        </div>
+        <form id="chatForm" class="composer">
+          <button type="button" class="round-tool" id="micBtn" aria-label="التحدث صوتياً" title="التحدث صوتياً">🎙</button>
+          <textarea id="promptInput" rows="1" placeholder="اكتب رسالتك إلى أسد..." aria-label="اكتب رسالتك" required></textarea>
+          <button type="submit" class="send-btn" id="sendBtn" aria-label="إرسال الرسالة">➤</button>
+        </form>
+        <p class="disclaimer">قد يخطئ الذكاء الاصطناعي؛ تحقق من المعلومات المهمة. <span>Developed by Abu Asad</span></p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
